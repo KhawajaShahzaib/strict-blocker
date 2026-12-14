@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Strict Blocker</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <img src="../icons/icon32.png" alt="" width="24" height="24">
+    <h1>Strict Blocker</h1>
+    <label class="switch big" title="Turn all blocking on or off">
+      <input type="checkbox" id="enabled"><span></span>
+    </label>
+  </header>
+
+  <section class="site">
+    <div class="host" id="host">—</div>
+    <div class="status" id="status"></div>
+    <button id="siteToggle" type="button">Pause on this site</button>
+  </section>
+
+  <section class="opts">
+    <label class="row"><span>Block adult &amp; vulgar sites</span>
+      <span class="switch"><input type="checkbox" id="adult"><span></span></span></label>
+    <label class="row"><span>Force SafeSearch &amp; YouTube Restricted</span>
+      <span class="switch"><input type="checkbox" id="safesearch"><span></span></span></label>
+    <label class="row"><span>Stealth (hide from anti-adblock)</span>
+      <span class="switch"><input type="checkbox" id="stealth"><span></span></span></label>
+  </section>
+
+  <details>
+    <summary>Paused sites (<span id="count">0</span>)</summary>
+    <ul id="list"></ul>
+    <form id="addForm">
+      <input id="addHost" placeholder="example.com" autocomplete="off">
+      <button type="submit">Add</button>
+    </form>
+  </details>
+
+  <footer>Made by Khwaja Shahzaib</footer>
+
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Strict Blocker",
+  "version": "1.0.0",
+  "author": "Khwaja Shahzaib",
+  "description": "Strict blocking of ads, trackers, popups and adult content, with anti-adblock stealth.",
+  "minimum_chrome_version": "111",
+  "permissions": ["declarativeNetRequest", "storage", "scripting", "tabs"],
+  "host_permissions": ["<all_urls>"],
+  "background": { "service_worker": "background.js" },
+  "action": {
+    "default_title": "Strict Blocker",
+    "default_popup": "popup/popup.html",
+    "default_icon": { "16": "icons/icon16.png", "32": "icons/icon32.png", "48": "icons/icon48.png" }
+  },
+  "icons": { "16": "icons/icon16.png", "48": "icons/icon48.png", "128": "icons/icon128.png" },
+  "declarative_net_request": {
+    "rule_resources": [
+      { "id": "ads", "enabled": true, "path": "rules/ads.json" },
+      { "id": "adult", "enabled": true, "path": "rules/adult.json" },
+      { "id": "safesearch", "enabled": true, "path": "rules/safesearch.json" }
+    ]
+  },
+  "web_accessible_resources": [
+    { "resources": ["blocked.html", "blocked.js", "icons/*", "surrogates/*"], "matches": ["<all_urls>"] }
+  ]
+}

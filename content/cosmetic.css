@@ -1,0 +1,83 @@
+/* Strict Blocker - cosmetic filters. Injected by the extension (not as a <style>
+   tag in the page), so sites cannot find it in the DOM. */
+
+/* Google / generic ad slots */
+ins.adsbygoogle, [id^="google_ads_"], [id^="google_ads_iframe"], [id^="div-gpt-ad"],
+[id^="gpt-ad"], [id^="dfp-ad"], [class^="dfp-ad"], [data-google-query-id],
+[data-ad-slot], [data-ad-client], [data-ad-unit], [data-adunit], [data-ad-target],
+[data-dfp-id], [data-native-ad], [data-ad], [data-ads], [data-advertisement],
+amp-ad, amp-embed[type="taboola"], amp-sticky-ad, amp-auto-ads,
+iframe[src*="doubleclick.net"], iframe[src*="googlesyndication.com"],
+iframe[src*="amazon-adsystem.com"], iframe[src*="adnxs.com"], iframe[id^="google_ads"],
+iframe[name^="google_ads"], iframe[src*="/ads/"], iframe[src*="adserver"],
+a[href*="doubleclick.net/"], a[href*="googleadservices.com/"], a[href^="https://ad."],
+a[href*="/aclk?"], a[href*="adclick"], a[href*="popads.net"], a[href*="exoclick"] {
+  display: none !important;
+}
+
+/* Common ad class / id names */
+.ad, .ads, .adsbox, .ad-box, .adbox, .ad-banner, .adBanner, .banner-ad, .banner_ad,
+.ad-container, .ad_container, .adContainer, .ad-wrapper, .ad_wrapper, .adWrapper,
+.ad-slot, .adslot, .ad-unit, .ad_unit, .adunit, .ad-zone, .ad-placement, .ad-placeholder,
+.ad-leaderboard, .leaderboard-ad, .ad-sidebar, .sidebar-ad, .ad-header, .header-ad,
+.ad-footer, .footer-ad, .ad-inline, .inline-ad, .in-article-ad, .ad-article,
+.advert, .adverts, .advertisement, .advertisements, .advertising, .advertorial,
+.sponsored-ad, .sponsor-ad, .sponsored-content, .sponsoredContent, .sponsored-post,
+.sponsored-links, .sponsored_links, .promoted-content, .paid-content, .native-ad,
+.text-ad, .textAd, .text_ads, .pub_300x250, .pub_728x90, .afs_ads, .adsense,
+.ad-300x250, .ad-728x90, .ad-160x600, .ad-320x50, .ad-970x250, .sticky-ad, .stickyAd,
+.ad-sticky, .floating-ad, .float-ad, .adhesion-ad, .anchor-ad, .ad-popup, .popup-ad,
+.interstitial-ad, .ad-interstitial, .video-ad, .preroll-ad, .ad-overlay,
+#ad, #ads, #adsbox, #ad-banner, #adBanner, #ad_banner, #ad-container, #ad_container,
+#ad-wrapper, #ad-slot, #ad-leaderboard, #leaderboard-ad, #ad-sidebar, #sidebar-ad,
+#ad-header, #ad-footer, #advert, #advertisement, #advertising, #sponsored, #sponsor-ad,
+#top-ad, #topAd, #bottom-ad, #right-ad, #left-ad, #sticky-ad, #banner-ad {
+  display: none !important;
+}
+
+/* Content recommendation / "around the web" networks */
+[id^="taboola-"], .taboola, .trc_related_container, .trc_rbox_container, .tbl-feed-container,
+.OUTBRAIN, [data-widget-id][data-src*="outbrain"], .ob-widget, .ob-smartfeed-wrapper,
+.mgid, [id^="mgid_"], [class*="mgbox"], .revcontent, [id^="rc-widget"], .zergnet-widget,
+#zergnet-widget, .rc-widget, [id^="rcjsload"], .adngin, .connatix, .primis-player,
+.ex-co-player, .anyclip-widget {
+  display: none !important;
+}
+
+/* YouTube */
+ytd-ad-slot-renderer, ytd-in-feed-ad-layout-renderer, ytd-promoted-sparkles-web-renderer,
+ytd-promoted-video-renderer, ytd-display-ad-renderer, ytd-compact-promoted-video-renderer,
+ytd-action-companion-ad-renderer, ytd-banner-promo-renderer, ytd-statement-banner-renderer,
+ytd-search-pyv-renderer, ytd-player-legacy-desktop-watch-ads-renderer,
+ytd-engagement-panel-section-list-renderer[target-id="engagement-panel-ads"],
+ytd-rich-item-renderer:has(> #content > ytd-ad-slot-renderer),
+ytd-reel-video-renderer:has(.ytd-ad-slot-renderer),
+#player-ads, #masthead-ad, #panels > ytd-ads-engagement-panel-content-renderer,
+.ytp-ad-overlay-container, .ytp-ad-overlay-slot, .ytp-ad-image-overlay,
+.ytd-merch-shelf-renderer, ytd-merch-shelf-renderer {
+  display: none !important;
+}
+
+/* Search engines */
+#tads, #tadsb, #bottomads, .commercial-unit-desktop-top, .commercial-unit-desktop-rhs,
+.cu-container, div[data-text-ad], .b_ad, li.b_ad, .b_adBottom, .b_adTop,
+[data-testid="ad"], [data-testid="adBadge"], [data-testid="placementTracking"],
+.result--ad, [data-layout="ad"], .searchCenterTopAds, .searchCenterBottomAds {
+  display: none !important;
+}
+
+/* Social feeds */
+shreddit-ad-post, shreddit-comments-page-ad, .promotedlink, [data-promoted="true"],
+div[data-testid="cellInnerDiv"]:has([data-testid="placementTracking"]),
+[aria-label="Sponsored"], [aria-label="Advertisement"], [aria-label="advertisement"] {
+  display: none !important;
+}
+
+/* Popunder shells and ad-network containers */
+.popunder, #popunder, .pop-under, [class*="popunder"], [id*="popunder"],
+div[id^="adm-container"], div[class^="adm-"], [id^="ezoic-pub-ad"], .ezoic-ad,
+span[id^="ezoic-pub-ad"], .adthrive, .adthrive-ad, [class*="adthrive-"], .mv-ad-box,
+[id^="AdThrive_"], .raptive-ad, [class*="raptive-"], .freestar-ad, [id^="fs-ad"],
+[class*="freestar"], .monumetric-ad, [id^="mmt-"], .ad-wrap, .adWrap, .adsWrapper {
+  display: none !important;
+}
